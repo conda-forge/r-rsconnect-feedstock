@@ -3,7 +3,7 @@
 
 package:
   name: r-rsconnect
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 47d94a6c693cec08d71465860aebeb87c9d3ae2256ff5ed63814be5ea519212c
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
